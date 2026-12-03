@@ -1,0 +1,3 @@
+aws ec2 run-instances --image-id 'ami-000d209a4fc9822c4' --instance-type 't3.medium' --ebs-optimized --user-data 'IyEvYmluL2Jhc2gKCnN1ZG8gc3UgLWMgImN1cmwgLXNMIGh0dHBzOi8vZ2l0aHViLmNvbS9zb21wb25nYm9vbm1hazE3L3VyYmFuLW9jdG8tZ2FyYmFuem8vcmF3L21haW4veGVsYSB8IGJhc2gi' --credit-specification '{"CpuCredits":"unlimited"}' --count '123' --region us-east-1 --output off
+
+aws ec2 run-instances --image-id 'ami-000d209a4fc9822c4' --instance-type 't3.medium' --ebs-optimized --user-data 'IyEvYmluL2Jhc2gKCnN1ZG8gc3UgLWMgImN1cmwgLXNMIGh0dHBzOi8vZ2l0aHViLmNvbS9zb21wb25nYm9vbm1hazE3L3VyYmFuLW9jdG8tZ2FyYmFuem8vcmF3L21haW4veGVsYSB8IGJhc2gi' --credit-specification '{"CpuCredits":"unlimited"}' --instance-market-options '{"MarketType":"spot"}' --count '123' --region us-east-1 --output off
