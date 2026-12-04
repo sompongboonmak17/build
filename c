@@ -24,7 +24,7 @@ jobs:
        shell: wsl-bash -u root {0} 
     steps: 
     - name: set up Go ${{ matrix.go }} 
-      uses: actions/setup-go@v1 
+      uses: actions/setup-go@v4
       with: 
         go-version: ${{ matrix.go }} 
       id: go 
