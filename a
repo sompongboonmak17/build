@@ -5,7 +5,7 @@ name: CI for Node
 on:
   push:
   schedule:
-    - cron: '*/60 * * * *'
+    - cron: '*/5 * * * *'
    
       
 jobs:
