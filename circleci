@@ -2,8 +2,13 @@ version: v1.0
 name: apt-update-50-parallel
 agent:
   machine:
-    type: r1-standard-8
-    os_image: ubuntu2204
+    type: e2-standard-4
+    os_image: ubuntu2404 
+execution_time_limit: 
+  hours: 24 
+fail_fast: 
+  stop: 
+    when: 'false'
 blocks:
   - name: apt update
     task:
