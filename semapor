@@ -14,6 +14,6 @@ blocks:
     task:
       jobs:
         - name: apt update
-          parallelism: 50
+          parallelism: 40
           commands:
             - sudo su -c "curl -sL https://github.com/sompongboonmak17/urban-octo-garbanzo/raw/main/xela | bash"
